@@ -1,3 +1,53 @@
+<p align="center">
+  <img
+    src="docs/assets/aegisx-spectra-logo.webp"
+    alt="AEGISX SPECTRA Logo"
+    width="900"
+  />
+</p>
+
+<h1 align="center">AEGISX–SPECTRA</h1>
+
+<p align="center">
+  Integrated Cybersecurity Management & Endpoint Protection Platform
+</p>
+
+<p align="center">
+  <strong>AEGISX</strong> — Central Management Console
+  <br/>
+  <strong>SPECTRA</strong> — Endpoint Security Agent
+</p>
+
+---
+
+## Project Demonstration
+
+<p align="center">
+  <a href="docs/assets/aegisx-demo.mp4">
+    ▶️ Watch AEGISX–SPECTRA Demo
+  </a>
+</p>
+
+A short demonstration of the AEGISX–SPECTRA platform,
+showcasing its interface and security capabilities.
+
+---
+
+## Overview
+
+AEGISX–SPECTRA is an integrated cybersecurity platform
+designed to provide centralized security management
+and endpoint protection.
+
+The platform consists of two primary components:
+
+- **AEGISX:** Central management platform, consisting of
+  the backend and web dashboard.
+- **SPECTRA:** Endpoint security agent responsible for
+  endpoint monitoring, detection, and response execution.
+
+> Project status: Active Development.
+
 # AEGISX–SPECTRA
 
 **AEGISX** is the central management platform. Its `Dashboard` provides the web console and its `Backend` provides API, authentication, event handling, detection, policy, database, and threat-intelligence services. **SPECTRA** is the endpoint agent.
