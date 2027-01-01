@@ -20,18 +20,7 @@
 
 ---
 
-## Project Demonstration
 
-<p align="center">
-  <a href="docs/assets/aegisx_demo.mp4">
-    <img src="docs/assets/aegisx-demo.gif" width="900" alt="AEGISX-SPECTRA Demo"/>
-  </a>
-</p>
-
-A short demonstration of the AEGISX–SPECTRA platform,
-showcasing its interface and security capabilities.
-
----
 
 ## Overview
 
