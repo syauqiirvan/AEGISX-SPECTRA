@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="docs/assets/aegisx-spectra-logo.webp"
+    src="docs/assets/aegisx-demo.png"
     alt="AEGISX SPECTRA Logo"
     width="900"
   />
