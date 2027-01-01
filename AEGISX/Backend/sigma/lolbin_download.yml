@@ -1,0 +1,12 @@
+title: Windows tool used to download files
+id: edr-local-0002
+level: high
+logsource: {product: windows, category: process_creation}
+detection:
+  certutil:
+    Image|endswith: '\certutil.exe'
+    CommandLine|contains: 'urlcache'
+  bitsadmin:
+    Image|endswith: '\bitsadmin.exe'
+    CommandLine|contains: '/transfer'
+  condition: 1 of them

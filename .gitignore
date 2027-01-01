@@ -1,0 +1,52 @@
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Python environments and cache
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Node.js build/dependencies
+node_modules/
+dist/
+.vite/
+
+# Local databases and SQLite sidecars
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# Runtime telemetry, logs and local scan output
+logs/
+*.log
+SPECTRA/agent_queue.jsonl
+SPECTRA/scanned.txt
+
+# Local migrated allow/block lists (may contain endpoint-specific indicators)
+AEGISX/Backend/allowlist.txt
+AEGISX/Backend/blocklist.txt
+AEGISX/Backend/*.txt.migrated
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary/editor files
+*.tmp
+*.bak
+*.swp
+
+AEGISX/Backend/*.db
+AEGISX/Backend/*.db-shm
+AEGISX/Backend/*.db-wal
+AEGISX/Backend/.env
+AEGISX/Dashboard/.env.local
