@@ -24,7 +24,7 @@
 
 <p align="center">
   <a href="docs/assets/aegisx_demo.mp4">
-    ▶️ Watch AEGISX–SPECTRA Demo
+    <img src="docs/assets/aegisx-demo.gif" width="900" alt="AEGISX-SPECTRA Demo"/>
   </a>
 </p>
 
