@@ -23,7 +23,7 @@
 ## Project Demonstration
 
 <p align="center">
-  <a href="docs/assets/aegisx-demo.mp4">
+  <a href="docs/assets/aegisx_demo.mp4">
     ▶️ Watch AEGISX–SPECTRA Demo
   </a>
 </p>
