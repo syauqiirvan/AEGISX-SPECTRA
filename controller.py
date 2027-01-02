@@ -14,7 +14,7 @@ procs, wanted = {}, True
 def python(folder): return str(ROOT / folder / ".venv" / "Scripts" / "python.exe")
 
 CMDS = {"backend": ("AEGISX/Backend", [python("AEGISX/Backend"), "-m", "uvicorn", "app.main:app", "--host", "127.0.0.1", "--port", "8000"]),
-        "agent": ("Agent", [python("SPECTRA"), "agent.py"]),
+        "agent": ("SPECTRA", [python("SPECTRA"), "agent.py"]),
         "dashboard": ("AEGISX/Dashboard", [shutil.which("npm.cmd") or "npm", "run", "dev"])}
 
 def start():
