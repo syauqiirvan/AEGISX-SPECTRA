@@ -1,4 +1,4 @@
-$envFile = Join-Path $PSScriptRoot "Backend\.env"
+$envFile = Join-Path $PSScriptRoot "AEGISX\Backend\.env"
 if (-not (Test-Path $envFile)) { Write-Host "Tidak ketemu $envFile. Taruh script ini di folder EDR."; return }
 $lines = Get-Content $envFile
 "--- API key"
