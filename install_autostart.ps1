@@ -1,5 +1,5 @@
 $root = $PSScriptRoot
-$py = Join-Path $root "Backend\.venv\Scripts\pythonw.exe"
+$py = Join-Path $root "AEGISX\Backend\.venv\Scripts\pythonw.exe"
 if (-not (Test-Path $py)) { Write-Error "Backend\.venv belum ada"; exit 1 }
 $action = New-ScheduledTaskAction -Execute $py -Argument "`"$root\controller.py`"" -WorkingDirectory $root
 $trigger = New-ScheduledTaskTrigger -AtLogOn -User "$env:USERDOMAIN\$env:USERNAME"
